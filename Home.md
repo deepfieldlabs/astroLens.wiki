@@ -4,6 +4,14 @@
 
 AstroLens is an open-source astronomical anomaly detection tool that uses deep learning to identify unusual objects in sky survey images -- automatically, at scale, and without human supervision.
 
+## See It In Action
+
+| | |
+|---|---|
+| ![Anomaly Detection](https://raw.githubusercontent.com/samantaba/astroLens/main/assets/detect.gif) | **Anomaly Detection** -- AI identifies unusual objects with OOD scoring and YOLO transient detection |
+| ![Gallery & Viewer](https://raw.githubusercontent.com/samantaba/astroLens/main/assets/viewer.gif) | **Gallery & Viewer** -- Browse, inspect, and verify detected anomaly candidates |
+| ![Web Dashboard](https://raw.githubusercontent.com/samantaba/astroLens/main/assets/visualise.gif) | **Web Dashboard** -- Statistics, streaming charts, and analysis insights |
+
 ## Quick Navigation
 
 - [[Overview]] -- What AstroLens does and how it works

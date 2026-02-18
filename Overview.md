@@ -6,6 +6,11 @@ AstroLens uses machine learning to automatically discover unusual astronomical o
 - **Transient Mode**: Detects transient events (supernovae, variable stars) using YOLO object detection.
 - **Streaming Discovery** (v1.1.0): Runs autonomously for days, downloading and analyzing images 24/7 with self-correcting intelligence.
 
+## Demo
+
+![Anomaly Detection](https://raw.githubusercontent.com/samantaba/astroLens/main/assets/detect.gif)
+*Anomaly detection in action -- ViT classification, OOD scoring, and YOLO transient detection running on real survey images*
+
 ## Architecture
 
 ```

@@ -15,6 +15,11 @@ Open the app and navigate to the **Streaming** tab. Click **Start** to begin.
 ### From Web UI
 Navigate to `http://localhost:8080/streaming` to monitor progress and view charts.
 
+## Live Dashboard
+
+![Streaming Dashboard](https://raw.githubusercontent.com/samantaba/astroLens/main/assets/visualise.gif)
+*Real-time streaming discovery dashboard with charts, candidate rankings, and source effectiveness metrics*
+
 ## What It Does
 
 1. **Downloads images 24/7** from 5+ astronomical survey sources
