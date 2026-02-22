@@ -12,4 +12,4 @@
 
 ---
 
-[GitHub Repository](https://github.com/samantaba/astroLens)
+[Website](https://deepfieldlabs.github.io) | [GitHub](https://github.com/samantaba/astroLens)

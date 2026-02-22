@@ -25,14 +25,16 @@ AstroLens is an open-source astronomical anomaly detection tool that uses deep l
 
 Version 1.1.0 introduces **Streaming Discovery** -- a fully autonomous pipeline that downloads images from major astronomical archives, classifies them using a Vision Transformer and YOLO transient detector, self-corrects its detection thresholds in real time, and cross-references every finding against the SIMBAD international astronomical database.
 
-**3-day autonomous validation run results:**
-- 20,997 images analyzed from 7 survey sources
-- 3,458 anomaly candidates across 354 unique sky regions
+**Autonomous validation run results:**
+- 22,195 images analyzed from 7 survey sources across 5,471 unique sky regions
+- 3,541 anomaly candidates identified
+- 269 known objects independently recovered and confirmed against SIMBAD/NED
 - YOLO transient detection: 99.5% mAP50
-- Known objects independently recovered: SN 2014J, NGC 3690, SDSS J0252+0039
+- Notable recoveries include SN 2014J, NGC 3690, SDSS J0252+0039
 
 ## Links
 
+- [Website](https://deepfieldlabs.github.io)
 - [GitHub Repository](https://github.com/samantaba/astroLens)
 - [Release Notes](https://github.com/samantaba/astroLens/releases)
 - [Issues](https://github.com/samantaba/astroLens/issues)
